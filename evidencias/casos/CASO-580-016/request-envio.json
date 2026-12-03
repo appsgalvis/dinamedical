@@ -1,0 +1,20 @@
+{
+  "consultaId": 16,
+  "identificadorCaso": "CASO-580-016",
+  "bundle": {
+    "resourceType": "Bundle",
+    "entryCount": 3
+  },
+  "paqueteSivigila": {
+    "meta": {
+      "tipo": "notificacion_sivigila_simulada",
+      "version": "1.0",
+      "generado_en": "2026-12-03T14:44:59.629Z",
+      "identificador_caso": "CASO-580-016",
+      "codigo_evento": "580",
+      "nombre_evento": "MORTALIDAD POR DENGUE",
+      "ips_id": 1,
+      "ips_nombre": "sion"
+    }
+  }
+}

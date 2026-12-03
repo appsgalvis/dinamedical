@@ -1,0 +1,22 @@
+{
+  "fhir": {
+    "id": 3,
+    "estado": "recibido_ok",
+    "recibidoEn": "2026-12-03T14:45:18.264Z",
+    "tipo": "fhir_bundle",
+    "validacion": {
+      "ok": true,
+      "tipo": "fhir_bundle"
+    }
+  },
+  "sivigila": {
+    "id": 4,
+    "estado": "recibido_ok",
+    "recibidoEn": "2026-12-03T14:45:18.276Z",
+    "tipo": "sivigila_simulado",
+    "validacion": {
+      "ok": true,
+      "tipo": "sivigila_simulado"
+    }
+  }
+}

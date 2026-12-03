@@ -1,0 +1,18 @@
+{
+  "ejecutado_en": "2026-12-03T14:45:09.652Z",
+  "api_base": "http://127.0.0.1:3002",
+  "escenario": "Usuario IPS Sur intenta GET /api/consultas/:id de consulta en otra IPS",
+  "ips_usuario_sur": 1003,
+  "consulta_objetivo": {
+    "consulta_id": 1,
+    "ips_id": 1,
+    "ips_nombre": "sion"
+  },
+  "usuario": "medico.sur@dinamedical.com",
+  "resultado_http": 403,
+  "cuerpo": {
+    "error": "Sin acceso"
+  },
+  "criterio_aceptacion": "HTTP 403 o 404",
+  "cumple": true
+}

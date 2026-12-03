@@ -1,0 +1,113 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-12-03T14:45:18.194Z",
+  "identifier": {
+    "system": "https://dinamedical.solucion-digital.com/fhir/bundle",
+    "value": "CASO-210-019"
+  },
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:f6e49f8d-9af7-404c-8035-cf2bde3596da",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "f6e49f8d-9af7-404c-8035-cf2bde3596da",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "urn:oid:2.16.170.1.2.2",
+            "value": "99001018"
+          }
+        ],
+        "name": [
+          {
+            "text": "NATALIA PAOLA MARIN DUQUE",
+            "family": "MARIN",
+            "given": [
+              "NATALIA"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1997-11-30"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:50a5f0ed-13ef-449d-9bf0-a011522abb94",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "50a5f0ed-13ef-449d-9bf0-a011522abb94",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "urn:uuid:f6e49f8d-9af7-404c-8035-cf2bde3596da"
+        },
+        "period": {
+          "start": "2026-11-09T02:04:36.113Z"
+        },
+        "identifier": [
+          {
+            "system": "urn:ietf:rfc:3986",
+            "value": "CASO-210-019"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:838b8d97-4eba-4fef-9913-81c42019d7b4",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "838b8d97-4eba-4fef-9913-81c42019d7b4",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "provisional"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "encounter-diagnosis"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "38362002",
+              "display": "Dengue"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:f6e49f8d-9af7-404c-8035-cf2bde3596da"
+        },
+        "encounter": {
+          "reference": "urn:uuid:50a5f0ed-13ef-449d-9bf0-a011522abb94"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "condicion": {
+    "sistema": "http://snomed.info/sct",
+    "codigo": "38362002",
+    "display": "Dengue"
+  },
+  "prueba_lab": null
+}

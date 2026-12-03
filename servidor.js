@@ -19,6 +19,7 @@ const rutasConsultas = require('./rutas/consultas');
 const rutasHistorias = require('./rutas/historias');
 const rutasFichaDatosBasicos = require('./rutas/ficha-datos-basicos');
 const rutasDetallesEventos = require('./rutas/detalles-eventos');
+const rutasInteroperabilidad = require('./rutas/interoperabilidad');
 
 // Crear aplicación Express
 const app = express();
@@ -84,6 +85,7 @@ app.use('/api/consultas', rutasConsultas);
 app.use('/api/historias', rutasHistorias);
 app.use('/api/ficha-datos-basicos', rutasFichaDatosBasicos);
 app.use('/api/detalles-eventos', rutasDetallesEventos);
+app.use('/api/interoperabilidad', rutasInteroperabilidad);
 
 // SPA: rutas del frontend van al index; API desconocida = 404
 app.get('*', (req, res) => {

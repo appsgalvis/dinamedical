@@ -2,6 +2,8 @@
 
 Sistema para Institución Prestadora de Salud. API + Frontend en contenedor separado.
 
+**Plan de cierre Fase 5 (UNAD):** [PLAN-TRABAJO-FASE5.md](./PLAN-TRABAJO-FASE5.md) · Evidencias de prueba: [evidencias/](./evidencias/).
+
 ## Propósito y problema que aborda
 
 En el marco del proyecto de grado **«Sistema unificado de historia clínica interoperable con estandarización de variables epidemiológicas»**, se identifica que en Colombia coexisten múltiples sistemas clínicos no estandarizados: eso dificulta la **trazabilidad del paciente** entre IPS y hace que la notificación a **SIVIGILA** dependa a menudo de **transcripciones manuales**, con retrasos y riesgo de inconsistencia en el dato epidemiológico.
@@ -141,13 +143,41 @@ Repositorio visible para revisión del tutor y pares; los catálogos de eventos 
 .\scripts\ejecutar-migracion-006-dinamedical.ps1
 ```
 
-## Usuario administrador inicial
+## Reproducir en laboratorio (Fase 5)
+
+1. Copiar variables: `cp .env.example .env` (Windows: copiar manualmente) y ajustar credenciales MSSQL y `JWT_SECRETO`.
+2. Aplicar migraciones en orden (`migraciones/`), incluyendo **080** (`intercambios_simulados`) y **081** (IPS Sur demo).
+3. Arrancar API: `node servidor.js` o `docker compose up -d --build dinamedical` (stack en el monorepo `docker-ssl/n8n-evolution-api` con servicio `dinamedical-web-api` y MSSQL compartido).
+4. Semillas opcionales:
+   - `node scripts/semilla-usuarios-demo.js`
+   - `node scripts/semilla-prueba-dos-ips.js` (prueba **R3** dos IPS)
+5. Pruebas automatizadas:
+   - `node scripts/smoke-interoperabilidad.js`
+   - `node scripts/ejecutar-caso-piloto-dengue-fhir.js` → escribe en `evidencias/casos/CASO-210-001/`
+   - Con API en marcha: `node scripts/prueba-aislamiento-ips.js`
+
+### API de interoperabilidad (JWT)
+
+| Método | Ruta | Descripción |
+|--------|------|-------------|
+| GET | `/api/interoperabilidad/fhir/consulta/:id` | Bundle FHIR R4 (dengue 210/220/580) + paquete SIVIGILA simulado |
+| GET | `/api/interoperabilidad/sivigila/consulta/:id` | Solo paquete SIVIGILA simulado |
+| POST | `/api/interoperabilidad/fhir/consulta/:id/enviar` | Genera y registra intercambio en `intercambios_simulados` |
+| POST | `/api/interoperabilidad/receptor` | Receptor simulado (valida Bundle o paquete SIVIGILA) |
+
+Mapeo terminológico: `evidencias/mapeo-terminologia-dengue-210.json`.
+
+Plan y matriz del proyecto: [PLAN-TRABAJO-FASE5.md](./PLAN-TRABAJO-FASE5.md).
+
+## Solo demostración académica (entorno público)
+
+Credenciales de ejemplo en la demo en línea — **no** usar en despliegue propio sin cambiar claves:
 
 - **Email**: admin@dinamedical.com
 - **Clave**: Admin123!
-- **Rol**: Administrador Dinamedical (acceso total)
+- **Rol**: Administrador Dinamedical
 
-Cambiar la clave después del primer login.
+En instalación local, crear usuarios vía migraciones/semillas y `.env`.
 
 ## Demo visual estática (respaldo)
 

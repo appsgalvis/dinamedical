@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "tipo": "notificacion_sivigila_simulada",
+    "version": "1.0",
+    "generado_en": "2026-12-03T14:45:18.194Z",
+    "identificador_caso": "CASO-210-019",
+    "codigo_evento": "210",
+    "nombre_evento": "DENGUE",
+    "ips_id": 1,
+    "ips_nombre": "sion"
+  },
+  "datos_basicos": {
+    "fecha_notificacion": "2026-08-17T00:00:00.000Z",
+    "tipo_documento": "CC",
+    "numero_documento": "99001018",
+    "sexo": "F",
+    "fecha_inicio_sintomas": "2026-08-06T00:00:00.000Z",
+    "clasificacion_inicial": "5",
+    "condicion_final": "1",
+    "estado_notificacion": "notificada"
+  },
+  "consulta_clinica": {
+    "consulta_id": 19,
+    "fecha_consulta": null,
+    "resumen": null,
+    "signos_vitales": {
+      "temperatura_c": null,
+      "frecuencia_cardiaca": null,
+      "saturacion_o2": null,
+      "ta_sistolica": null,
+      "ta_diastolica": null
+    }
+  },
+  "detalle_evento": {
+    "210_desplazamiento_15_dias": "1",
+    "210_lugar_desplazamiento": "Reporte de laboratorio",
+    "210_familiar_sintomatologia": "1",
+    "210_establecimiento_trabajo": "Zona rural",
+    "210_hallazgos_sin_signos": [
+      "3",
+      "4"
+    ],
+    "210_clasificacion_final": "2",
+    "210_conducta": "1",
+    "210_fecha_toma_examen": "2026-08-11",
+    "210_fecha_recepcion_examen": "2026-08-12",
+    "210_muestra_lab": "13",
+    "210_prueba_lab": "2",
+    "210_agente_lab": "3",
+    "210_resultado_lab": "3",
+    "210_fecha_resultado": "2026-08-13"
+  }
+}

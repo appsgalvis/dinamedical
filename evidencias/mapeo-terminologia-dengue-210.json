@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "evento_codigo": "210",
+    "evento_nombre": "Dengue",
+    "version_terminologia": "referencia-academica-2025",
+    "fuentes": {
+      "snomed_ct": "http://snomed.info/sct",
+      "loinc": "http://loinc.org"
+    }
+  },
+  "clasificacion_final": {
+    "1": { "sistema": "http://snomed.info/sct", "codigo": "38362002", "display": "Dengue" },
+    "2": { "sistema": "http://snomed.info/sct", "codigo": "191005008", "display": "Dengue con signos de alarma" },
+    "3": { "sistema": "http://snomed.info/sct", "codigo": "20927009", "display": "Dengue grave" }
+  },
+  "prueba_lab": {
+    "0": { "sistema": "http://loinc.org", "codigo": "23947-5", "display": "Dengue virus NS1 Ag [Presence] in Serum" },
+    "2": { "sistema": "http://loinc.org", "codigo": "29537-8", "display": "Dengue virus IgM Ab [Presence] in Serum" }
+  },
+  "signos_vitales": {
+    "temperatura_c": { "sistema": "http://loinc.org", "codigo": "8310-5", "display": "Body temperature" },
+    "frecuencia_cardiaca": { "sistema": "http://loinc.org", "codigo": "8867-4", "display": "Heart rate" },
+    "saturacion_o2": { "sistema": "http://loinc.org", "codigo": "2708-6", "display": "Oxygen saturation" },
+    "plaquetas": { "sistema": "http://loinc.org", "codigo": "777-3", "display": "Platelets [#/volume] in Blood" }
+  },
+  "campos_sivigila_simulados": {
+    "codigo_evento": "210",
+    "esquema": "notificacion_ins_simulada_v1"
+  }
+}

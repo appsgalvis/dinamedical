@@ -1,0 +1,113 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "timestamp": "2026-12-03T14:44:59.629Z",
+  "identifier": {
+    "system": "https://dinamedical.solucion-digital.com/fhir/bundle",
+    "value": "CASO-580-016"
+  },
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:cec230c8-6020-4298-a6b2-1e7a474213a4",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "cec230c8-6020-4298-a6b2-1e7a474213a4",
+        "meta": {
+          "profile": [
+            "http://hl7.org/fhir/StructureDefinition/Patient"
+          ]
+        },
+        "identifier": [
+          {
+            "system": "urn:oid:2.16.170.1.2.2",
+            "value": "99001015"
+          }
+        ],
+        "name": [
+          {
+            "text": "MIGUEL ANGEL OSORIO LONDOÑO",
+            "family": "OSORIO",
+            "given": [
+              "MIGUEL"
+            ]
+          }
+        ],
+        "gender": "male",
+        "birthDate": "1980-07-18"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:072601cb-2907-4044-9c24-45332b25f1b3",
+      "resource": {
+        "resourceType": "Encounter",
+        "id": "072601cb-2907-4044-9c24-45332b25f1b3",
+        "status": "finished",
+        "class": {
+          "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+          "code": "AMB",
+          "display": "ambulatory"
+        },
+        "subject": {
+          "reference": "urn:uuid:cec230c8-6020-4298-a6b2-1e7a474213a4"
+        },
+        "period": {
+          "start": "2026-11-09T02:04:35.986Z"
+        },
+        "identifier": [
+          {
+            "system": "urn:ietf:rfc:3986",
+            "value": "CASO-580-016"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:63866daf-2e61-4f28-912a-5c0258b240e2",
+      "resource": {
+        "resourceType": "Condition",
+        "id": "63866daf-2e61-4f28-912a-5c0258b240e2",
+        "clinicalStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+              "code": "active"
+            }
+          ]
+        },
+        "verificationStatus": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+              "code": "provisional"
+            }
+          ]
+        },
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+                "code": "encounter-diagnosis"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://snomed.info/sct",
+              "code": "38362002",
+              "display": "Dengue"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:cec230c8-6020-4298-a6b2-1e7a474213a4"
+        },
+        "encounter": {
+          "reference": "urn:uuid:072601cb-2907-4044-9c24-45332b25f1b3"
+        }
+      }
+    }
+  ]
+}

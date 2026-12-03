@@ -1,0 +1,20 @@
+{
+  "consultaId": 19,
+  "identificadorCaso": "CASO-210-019",
+  "bundle": {
+    "resourceType": "Bundle",
+    "entryCount": 3
+  },
+  "paqueteSivigila": {
+    "meta": {
+      "tipo": "notificacion_sivigila_simulada",
+      "version": "1.0",
+      "generado_en": "2026-12-03T14:45:18.194Z",
+      "identificador_caso": "CASO-210-019",
+      "codigo_evento": "210",
+      "nombre_evento": "DENGUE",
+      "ips_id": 1,
+      "ips_nombre": "sion"
+    }
+  }
+}
