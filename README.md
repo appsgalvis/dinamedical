@@ -2,7 +2,7 @@
 
 Sistema para Institución Prestadora de Salud. API + Frontend en contenedor separado.
 
-**Plan de cierre Fase 5 (UNAD):** [PLAN-TRABAJO-FASE5.md](./PLAN-TRABAJO-FASE5.md) · Evidencias de prueba: [evidencias/](./evidencias/).
+**Evidencias de prueba (Fase 5 / tutor):** [evidencias/](./evidencias/).
 
 ## Propósito y problema que aborda
 
@@ -166,8 +166,6 @@ Repositorio visible para revisión del tutor y pares; los catálogos de eventos 
 | POST | `/api/interoperabilidad/receptor` | Receptor simulado (valida Bundle o paquete SIVIGILA) |
 
 Mapeo terminológico: `evidencias/mapeo-terminologia-dengue-210.json`.
-
-Plan y matriz del proyecto: [PLAN-TRABAJO-FASE5.md](./PLAN-TRABAJO-FASE5.md).
 
 ## Solo demostración académica (entorno público)
 

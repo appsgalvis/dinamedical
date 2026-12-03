@@ -1,6 +1,9 @@
 node_modules/
 .env
 
+# Planificación interna del equipo (no publicar en GitHub)
+PLAN-TRABAJO-FASE5.md
+
 # Catálogos SIVIGILA en desarrollo (local). En GitHub solo se publican 026 + dengue 027.
 migraciones/*-detalles-*.sql
 !migraciones/026-detalles-eventos-dinamicos.sql

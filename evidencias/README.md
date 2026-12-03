@@ -2,8 +2,6 @@
 
 Artefactos **sintéticos** y salidas de prueba para que el tutor reproduzca lo declarado en el Anexo A del Documento Maestro.
 
-**Plan de trabajo:** ver [`../PLAN-TRABAJO-FASE5.md`](../PLAN-TRABAJO-FASE5.md).
-
 | Carpeta | Contenido esperado |
 |---------|-------------------|
 | `casos/CASO-210-001/` | Bundle FHIR, JSON SIVIGILA simulado, request/response del conector |
